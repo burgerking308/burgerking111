@@ -1,0 +1,22 @@
+# 编译产物
+build/
+cmake-build-*/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.obj
+*.d
+
+# IDE / 工具链本地配置
+.idea/
+.cproject
+.project
+.settings/
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
